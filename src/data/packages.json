@@ -1,0 +1,275 @@
+[
+  {
+    "id": "bali-golden-retreat",
+    "title": "Bali Sunlit Island Retreat",
+    "destination": "Ubud & Seminyak, Indonesia",
+    "category": "International",
+    "tags": ["International", "Honeymoon"],
+    "duration": "6 Days / 5 Nights",
+    "price": 68999,
+    "currency": "INR",
+    "rating": 4.9,
+    "reviews": 142,
+    "featured": true,
+    "badge": "Best Seller",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Flights", "4-Star Villas", "Daily Breakfast", "Private Transfers", "Island Tours"],
+    "exclusions": ["Visa on Arrival Fee", "Personal Shopping", "Travel Insurance"],
+    "summary": "Wake up to misty rice terraces in Ubud and golden beach sunsets in Seminyak with private villa stays and guided cultural tours.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Arrival in Denpasar & Ubud Check-in", "detail": "Private airport pickup, welcome coconut drink, and check-in to your jungle-view pool villa." },
+      { "day": "Day 2", "title": "Tegallalang Terraces & Sacred Temples", "detail": "Morning swing over emerald rice fields, Tirta Empul water temple visit, and Ubud art market walk." },
+      { "day": "Day 3", "title": "Kintamani Volcano & Coffee Tasting", "detail": "Scenic breakfast overlooking Mount Batur followed by a spice plantation tour." },
+      { "day": "Day 4", "title": "Transfer to Seminyak & Uluwatu Sunset", "detail": "Coastal drive to Seminyak beach resort and evening Kecak fire dance at Uluwatu Cliff." },
+      { "day": "Day 5", "title": "Nusa Penida Day Excursion", "detail": "Fast boat to Kelingking Beach, Angel's Billabong, and crystal-clear snorkeling bays." },
+      { "day": "Day 6", "title": "Leisure Morning & Departure", "detail": "Floating breakfast at leisure before your private transfer to Ngurah Rai Airport." }
+    ]
+  },
+  {
+    "id": "kerala-emerald-backwaters",
+    "title": "Kerala Backwaters & Misty Hills",
+    "destination": "Munnar, Thekkady & Alleppey",
+    "category": "Domestic",
+    "tags": ["Domestic", "Family"],
+    "duration": "5 Days / 4 Nights",
+    "price": 28499,
+    "currency": "INR",
+    "rating": 4.8,
+    "reviews": 198,
+    "featured": true,
+    "badge": "Family Favorite",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Boutique Resorts", "Houseboat Stay", "Breakfast & Dinner", "AC Sedan Cab", "Sightseeing"],
+    "exclusions": ["Flight / Train Tickets", "Entry Tickets at Parks", "Ayurvedic Spa Add-ons"],
+    "summary": "Drift through palm-fringed canals in a private wooden houseboat after breathing in Munnar's rolling tea plantations.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Kochi Arrival & Drive to Munnar", "detail": "Scenic drive past Cheeyappara waterfalls and spice gardens into Munnar's cool hills." },
+      { "day": "Day 2", "title": "Tea Museum & Eravikulam Peak", "detail": "Guided plantation trail, Mattupetty Dam boating, and sunset at Echo Point." },
+      { "day": "Day 3", "title": "Thekkady Wildlife & Spice Walk", "detail": "Periyar Lake boat cruise and aromatic cardamom & pepper estate tour." },
+      { "day": "Day 4", "title": "Alleppey Private Houseboat Cruise", "detail": "Board your luxury kettuvallam houseboat with freshly cooked Kerala sadya onboard." },
+      { "day": "Day 5", "title": "Fort Kochi Heritage & Departure", "detail": "See the Chinese fishing nets and colonial lanes before airport drop-off." }
+    ]
+  },
+  {
+    "id": "swiss-alpine-panorama",
+    "title": "Swiss Alps & Scenic Rail Escape",
+    "destination": "Zurich, Lucerne & Interlaken",
+    "category": "International",
+    "tags": ["International", "Family"],
+    "duration": "7 Days / 6 Nights",
+    "price": 149999,
+    "currency": "INR",
+    "rating": 4.9,
+    "reviews": 87,
+    "featured": true,
+    "badge": "Premium Pick",
+    "image": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Swiss Travel Pass", "4-Star Hotels", "Daily Breakfast", "Jungfraujoch Train", "Lake Cruise"],
+    "exclusions": ["Schengen Visa Fee", "Lunches & Dinners", "City Tourist Taxes"],
+    "summary": "Glide past snow-dusted peaks aboard panoramic Swiss trains, cruise emerald Lake Lucerne, and ascend to the Top of Europe.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Arrive in Zurich & Old Town", "detail": "Seamless rail transfer to your hotel and evening stroll along Bahnhofstrasse." },
+      { "day": "Day 2", "title": "Lucerne & Mount Titlis Rotair", "detail": "Ride the revolving cable car to glacier caves and cross Chapel Bridge." },
+      { "day": "Day 3", "title": "GoldenPass Line to Interlaken", "detail": "Panoramic train journey between turquoise lakes and alpine meadows." },
+      { "day": "Day 4", "title": "Jungfraujoch — Top of Europe", "detail": "Cogwheel rail ascent to 3,454m for sweeping Aletsch Glacier views." },
+      { "day": "Day 5", "title": "Lauterbrunnen Valley & Grindelwald", "detail": "Explore 72 waterfalls and optional cliff walk at Grindelwald First." },
+      { "day": "Day 6", "title": "Rhine Falls & Chocolate Factory", "detail": "Visit Europe's largest waterfall and Lindt Home of Chocolate." },
+      { "day": "Day 7", "title": "Departure from Zurich", "detail": "Morning coffee by the Limmat river and airport rail transfer." }
+    ]
+  },
+  {
+    "id": "maldives-overwater-bliss",
+    "title": "Maldives Overwater Lagoon Bliss",
+    "destination": "South Male Atoll, Maldives",
+    "category": "Honeymoon",
+    "tags": ["Honeymoon", "International"],
+    "duration": "4 Days / 3 Nights",
+    "price": 94500,
+    "currency": "INR",
+    "rating": 5.0,
+    "reviews": 116,
+    "featured": false,
+    "badge": "Honeymoon Special",
+    "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Overwater Villa", "All Meals Included", "Speedboat Transfer", "Sunset Dolphin Cruise", "Candlelight Dinner"],
+    "exclusions": ["International Airfare", "Scuba Diving Courses", "Personal Spa Treatments"],
+    "summary": "Step straight from your private wooden deck into warm turquoise lagoons with curated sunset cruises and barefoot luxury.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Male Arrival & Speedboat to Resort", "detail": "Check into your overwater villa with panoramic ocean glass panels." },
+      { "day": "Day 2", "title": "Coral Reef Snorkel & Sunset Cruise", "detail": "Guided house-reef snorkeling followed by a golden hour dolphin watch." },
+      { "day": "Day 3", "title": "Spa Morning & Beachfront Dinner", "detail": "Kayaking, infinity pool relaxation, and a private candlelit beach setup." },
+      { "day": "Day 4", "title": "Sunrise Breakfast & Departure", "detail": "Final dip in the lagoon before speedboat transfer to Male Airport." }
+    ]
+  },
+  {
+    "id": "ladakh-high-pass-expedition",
+    "title": "Ladakh High-Pass Adventure",
+    "destination": "Leh, Nubra Valley & Pangong",
+    "category": "Adventure",
+    "tags": ["Adventure", "Domestic"],
+    "duration": "6 Days / 5 Nights",
+    "price": 34999,
+    "currency": "INR",
+    "rating": 4.9,
+    "reviews": 164,
+    "featured": false,
+    "badge": "Thrill Seeker",
+    "image": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Luxury Camps & Hotels", "Inner Line Permits", "Breakfast & Dinner", "SUV / Bike Support", "Oxygen Backup"],
+    "exclusions": ["Flights to Leh", "Camel / ATV Ride Tickets", "Personal Cold-Weather Gear"],
+    "summary": "Cross the world's highest motorable passes, camp beneath starlit skies at Pangong Lake, and ride through dramatic Himalayan valleys.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Leh Arrival & Acclimatization", "detail": "Rest and hydrate before a gentle sunset visit to Shanti Stupa." },
+      { "day": "Day 2", "title": "Sham Valley & Magnetic Hill", "detail": "Sangam river confluence, Gurudwara Pathar Sahib, and Hall of Fame." },
+      { "day": "Day 3", "title": "Khardung La to Nubra Valley", "detail": "Cross 17,582 ft Khardung La to reach Hunder's silver sand dunes." },
+      { "day": "Day 4", "title": "Shyok Route to Pangong Tso", "detail": "Scenic river drive to the color-shifting high-altitude Pangong Lake." },
+      { "day": "Day 5", "title": "Chang La Pass & Thiksey Monastery", "detail": "Sunrise by the lake and return to Leh via Chang La and Rancho School." },
+      { "day": "Day 6", "title": "Departure from Leh", "detail": "Morning transfer to Kushok Bakula Rimpochee Airport." }
+    ]
+  },
+  {
+    "id": "rajasthan-royal-heritage",
+    "title": "Royal Rajasthan Heritage Trail",
+    "destination": "Jaipur, Jodhpur & Udaipur",
+    "category": "Domestic",
+    "tags": ["Domestic", "Family"],
+    "duration": "6 Days / 5 Nights",
+    "price": 32999,
+    "currency": "INR",
+    "rating": 4.8,
+    "reviews": 131,
+    "featured": false,
+    "badge": "Cultural Gem",
+    "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Heritage Havelis", "Daily Breakfast", "Chauffeur-Driven SUV", "Lake Pichola Boat Ride", "Local Guides"],
+    "exclusions": ["Monument Camera Fees", "Airfare / Rail", "Cultural Dinner Shows"],
+    "summary": "Step into sandstone forts, mirrored palaces, and lakeside havelis across India's most vibrant royal cities.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Jaipur Arrival & Pink City Walk", "detail": "Check into a heritage courtyard hotel and explore Hawa Mahal & Johari Bazaar." },
+      { "day": "Day 2", "title": "Amber Fort & City Palace", "detail": "Morning ascent to Amber Fort, Jal Mahal photo stop, and Jantar Mantar." },
+      { "day": "Day 3", "title": "Drive to Jodhpur — The Blue City", "detail": "Explore Mehrangarh Fort's towering ramparts and vibrant Clock Tower spice market." },
+      { "day": "Day 4", "title": "Ranakpur Temples to Udaipur", "detail": "Marvel at carved marble pillars en route to the City of Lakes." },
+      { "day": "Day 5", "title": "Udaipur Palaces & Sunset Boat Ride", "detail": "Visit City Palace, Saheliyon Ki Bari, and glide across Lake Pichola." },
+      { "day": "Day 6", "title": "Departure from Udaipur", "detail": "Relaxed breakfast before your airport drop-off." }
+    ]
+  },
+  {
+    "id": "santorini-aegean-romance",
+    "title": "Santorini & Athens Sunlit Escape",
+    "destination": "Athens & Santorini, Greece",
+    "category": "Honeymoon",
+    "tags": ["Honeymoon", "International"],
+    "duration": "6 Days / 5 Nights",
+    "price": 136000,
+    "currency": "INR",
+    "rating": 4.9,
+    "reviews": 74,
+    "featured": false,
+    "badge": "Couples Choice",
+    "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Caldera Cave Suite", "Ferry Transfers", "Catamaran Cruise", "Daily Breakfast", "Acropolis Tour"],
+    "exclusions": ["Schengen Visa", "International Flights", "City Environmental Tax"],
+    "summary": "Whitewashed cliffside suites, golden Aegean sunsets in Oia, and a private catamaran sail across volcanic coves.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Athens Arrival & Plaka Evening", "detail": "Boutique stay beneath the Acropolis with charming cobblestone dining." },
+      { "day": "Day 2", "title": "Acropolis & Ferry to Santorini", "detail": "Guided morning Parthenon tour and high-speed ferry to Santorini." },
+      { "day": "Day 3", "title": "Fira to Oia Cliffside Walk", "detail": "Blue-domed churches, boutique galleries, and Oia's iconic sunset." },
+      { "day": "Day 4", "title": "Caldera Catamaran & Hot Springs", "detail": "Swim at Red Beach, White Beach, and enjoy a freshly grilled Greek BBQ onboard." },
+      { "day": "Day 5", "title": "Volcanic Winery & Leisure", "detail": "Taste crisp Assyrtiko wines overlooking the endless blue caldera." },
+      { "day": "Day 6", "title": "Departure", "detail": "Morning coffee on your terrace before airport transfer." }
+    ]
+  },
+  {
+    "id": "singapore-family-wonderland",
+    "title": "Singapore Family Wonderland",
+    "destination": "Sentosa & Marina Bay, Singapore",
+    "category": "Family",
+    "tags": ["Family", "International"],
+    "duration": "5 Days / 4 Nights",
+    "price": 74999,
+    "currency": "INR",
+    "rating": 4.8,
+    "reviews": 153,
+    "featured": false,
+    "badge": "Kids Love It",
+    "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1508964942454-1a56651d54ac?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["4-Star Central Hotel", "Universal Studios Pass", "Gardens by the Bay", "Night Safari", "Airport Transfers"],
+    "exclusions": ["Singapore Visa", "Flights", "Personal Dining"],
+    "summary": "Supertrees glowing at dusk, thrilling rides at Universal Studios, and seamless family fun in Asia's cleanest garden city.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Arrival & Night Safari", "detail": "Hotel check-in and open-air tram ride through the nocturnal wildlife park." },
+      { "day": "Day 2", "title": "City Tour & Gardens by the Bay", "detail": "Merlion Park, Cloud Forest waterfall, and the Supertree Grove light show." },
+      { "day": "Day 3", "title": "Universal Studios Sentosa", "detail": "Full day of movie-themed roller coasters and Sentosa cable car rides." },
+      { "day": "Day 4", "title": "S.E.A. Aquarium & Orchard Road", "detail": "Morning marine wonders followed by family shopping and Clarke Quay cruise." },
+      { "day": "Day 5", "title": "Jewel Changi & Departure", "detail": "See the Rain Vortex indoor waterfall before boarding your flight home." }
+    ]
+  },
+  {
+    "id": "coorg-mysore-school-college-tour",
+    "title": "Mysore, Coorg & Wayanad Campus Tour",
+    "destination": "Mysore, Coorg & Wayanad",
+    "category": "Domestic",
+    "tags": ["Domestic", "Adventure", "Family"],
+    "duration": "4 Days / 3 Nights",
+    "price": 7999,
+    "currency": "INR",
+    "rating": 4.9,
+    "reviews": 215,
+    "featured": false,
+    "badge": "School & College",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1000&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "inclusions": ["Luxury AC Coach", "Student-Friendly Stays", "All Meals Included", "Tour Coordinator", "Campfire & DJ"],
+    "exclusions": ["Monument Camera Fees", "Personal Expenses", "Optional Adventure Sports"],
+    "summary": "Specially curated school & college group expedition departing from Mangalore with safe AC coaches, educational stops, and campfire nights.",
+    "itinerary": [
+      { "day": "Day 1", "title": "Mangalore Departure to Coorg", "detail": "Morning luxury coach departure, Dubare Elephant Camp, and Abbey Falls visit." },
+      { "day": "Day 2", "title": "Mysore Palace & Brindavan Gardens", "detail": "Historical palace tour, Chamundi Hills, and illuminated musical fountains." },
+      { "day": "Day 3", "title": "Wayanad Caves & Campfire Night", "detail": "Edakkal Caves exploration followed by student games, dinner, and campfire." },
+      { "day": "Day 4", "title": "Banasura Dam & Return to Mangalore", "detail": "Scenic reservoir visit and comfortable evening drop-back at campus." }
+    ]
+  }
+]

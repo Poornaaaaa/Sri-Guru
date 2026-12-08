@@ -1,0 +1,110 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Golden Hour in Oia, Santorini",
+    "location": "Santorini, Greece",
+    "category": "Beaches",
+    "aspect": "tall",
+    "src": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80",
+    "alt": "Whitewashed cliffside homes bathed in warm sunset light in Oia, Santorini"
+  },
+  {
+    "id": "gal-2",
+    "title": "Emerald Rice Terraces",
+    "location": "Ubud, Bali",
+    "category": "Nature",
+    "aspect": "wide",
+    "src": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+    "alt": "Lush green terraced hills and palm trees in Ubud, Bali"
+  },
+  {
+    "id": "gal-3",
+    "title": "Swiss Alpine Express",
+    "location": "Grindelwald, Switzerland",
+    "category": "Mountains",
+    "aspect": "square",
+    "src": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=900&q=80",
+    "alt": "Snowy Swiss mountain peaks above green alpine meadows"
+  },
+  {
+    "id": "gal-4",
+    "title": "Alleppey Backwater Dawn",
+    "location": "Kerala, India",
+    "category": "Nature",
+    "aspect": "tall",
+    "src": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=80",
+    "alt": "Traditional wooden houseboat gliding along serene palm-lined Kerala backwaters"
+  },
+  {
+    "id": "gal-5",
+    "title": "Turquoise Atoll Villas",
+    "location": "South Male Atoll, Maldives",
+    "category": "Beaches",
+    "aspect": "wide",
+    "src": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=80",
+    "alt": "Overwater bungalows connected by wooden jetty over crystal blue Maldives lagoon"
+  },
+  {
+    "id": "gal-6",
+    "title": "Jaipur Amber Courtyard",
+    "location": "Rajasthan, India",
+    "category": "Heritage",
+    "aspect": "square",
+    "src": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=900&q=80",
+    "alt": "Sandstone arches and ornate palace facade at Amber Fort in Jaipur"
+  },
+  {
+    "id": "gal-7",
+    "title": "Pangong Mirror Lake",
+    "location": "Ladakh, India",
+    "category": "Mountains",
+    "aspect": "wide",
+    "src": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?auto=format&fit=crop&w=900&q=80",
+    "alt": "Deep blue high-altitude Himalayan lake framed by sunlit rugged peaks in Ladakh"
+  },
+  {
+    "id": "gal-8",
+    "title": "Marina Bay Twilight",
+    "location": "Singapore",
+    "category": "Cityscapes",
+    "aspect": "tall",
+    "src": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=900&q=80",
+    "alt": "Glowing Singapore skyline reflected in Marina Bay at dusk"
+  },
+  {
+    "id": "gal-9",
+    "title": "Cappadocia Sunrise Balloons",
+    "location": "Goreme, Turkey",
+    "category": "Mountains",
+    "aspect": "square",
+    "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+    "alt": "Warm sunlit ocean waves along a pristine golden shoreline"
+  },
+  {
+    "id": "gal-10",
+    "title": "Taj Mahal Morning Mist",
+    "location": "Agra, India",
+    "category": "Heritage",
+    "aspect": "tall",
+    "src": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=900&q=80",
+    "alt": "Ivory marble domes of the Taj Mahal glowing in soft morning light"
+  },
+  {
+    "id": "gal-11",
+    "title": "Amalfi Sunlit Coast",
+    "location": "Positano, Italy",
+    "category": "Beaches",
+    "aspect": "square",
+    "src": "https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80",
+    "alt": "Pastel cliffside coastal village overlooking sparkling Mediterranean waters"
+  },
+  {
+    "id": "gal-12",
+    "title": "Kyoto Golden Pavilion",
+    "location": "Kyoto, Japan",
+    "category": "Cityscapes",
+    "aspect": "wide",
+    "src": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80",
+    "alt": "Traditional Japanese wooden street glowing with warm evening lanterns"
+  }
+]
